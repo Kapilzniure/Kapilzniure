@@ -66,8 +66,6 @@ I build ventures, software systems, interactive 3D experiences, and brand archit
   Architected luxury streetwear storefront concepts with a multi-warehouse retail admin panel (**PG HUB**) alongside custom retail prototypes.
 * **Real-Time & Experimental Software (`Code Battle Royale` | `ShoppingGhar`):**
   Built a real-time multiplayer competitive coding game and operated a C2C e-commerce venture (**ShoppingGhar**) through real logistics and market lessons.
-* **Hardware & Mechanical Prototyping (`Desktop Mechanical Arm`):**
-  Built a DIY mechanical desktop snack-delivery arm prototype combining physical mechanics and hands-on engineering.
 
 ---
 
